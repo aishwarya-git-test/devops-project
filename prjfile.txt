@@ -1,0 +1,2 @@
+ This is DevOps project file
+Testing the git concepts
